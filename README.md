@@ -1,4 +1,4 @@
-# Bank of Goodsoup
+# Bank of Goodsoup Simulator
 
 This is a Java console application that simulates basic checking and loan activity for a small bank. It was developed as a Computer Science 1 project. Requires JDK 14 or later.
 
